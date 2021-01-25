@@ -16,6 +16,8 @@ In short words, phase two is building a proof of work and causality based, weakl
 
 (Synchrony is required for issuance control of tokens only, not for transactions, thus 'weakly asynchronous')
 
+In addition we will be seeking to collaborate with projects building open source, security audited hardware, detached signers, offline mesh network systems that can maintain transaction throughput in areas with temporary outages of service, with integrating into current exchange systems from ATMs to exchanges, and ultimately negotiating contracts with gaming and online application developers to integrate this system into at least part of theirs.
+
 - switch to edwards curves for all security-related hash functions
 - change from elliptic curve to Schnorr signatures
 - eliminate the transaction processing scripting engine and replace it with a versioned API format that moves execution to optional part of node function
@@ -32,4 +34,4 @@ In short words, phase two is building a proof of work and causality based, weakl
 - the spore shell, the new 'wallet', which basically runs apps that do things on the network, eventually grows into a complete runtime and app delivery platform, and then also, its own development environment platform, and, well, the sky is the limit but the idea is to replace all centralised systems with entirely decentralised, open systems, from court archives and estates to proof of ownership of property tied to cryptographically secured micro markings and other machine readable proofs, to interest bearing deposits, to exchanges, to marketplaces.
 - this is not a 'panacaea' system but rather an attempt to build a distributed system framework that eliminates the need for anyone to roll anything again when it's already been done and polished. What *we* as Plan 9 Crypto will build on it, will be things that are essential to things for us, so we make the nice fast chain, the framework, we build a few of our own things like chat, social networks, etc, but the overall goal is we are building the technology that everyone will inevitably adopt:
 
-# YOU WILL BE ASSIMILATED
+### YOU WILL BE ASSIMILATED!!!
