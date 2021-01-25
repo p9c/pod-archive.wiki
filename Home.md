@@ -18,6 +18,8 @@ In short words, phase two is building a proof of work and causality based, weakl
 
 In addition we will be seeking to collaborate with projects building open source, security audited hardware, detached signers, offline mesh network systems that can maintain transaction throughput in areas with temporary outages of service, with integrating into current exchange systems from ATMs to exchanges, and ultimately negotiating contracts with gaming and online application developers to integrate this system into at least part of theirs.
 
+Also note, that 'compute' as I use it here just means 'work' and by work everything from checking a transaction builds on a valid previous transaction, to serving up a virtual reality collaborative environment, to using the network to obfuscate the path of traffic for large scale adversaries, to storing files to relaying streaming video and propagating it to unlimited scale.
+
 - switch to edwards curves for all security-related hash functions
 - change from elliptic curve to Schnorr signatures
 - eliminate the transaction processing scripting engine and replace it with a versioned API format that moves execution to optional part of node function
