@@ -2,8 +2,8 @@
 
 ## Phase One of Plan 9 (Plan 9 from Crypto Space Hard Fork)
 
-- long division based proof of work
-- shorter block times - 68 seconds
+- long division based proof of work (CPUs have the fastest dividers)
+- shorter block times - 68 seconds (to improve distribution with big miner userbase)
 - 9 different, prime based parallel block schedules with proportional rewards
 - multicast based mining control system for mining farms
 - cross platform GUI wallet with access to all necessary features
