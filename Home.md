@@ -10,7 +10,9 @@
 
 ## Phase Two of Plan 9 (You will be assimilated)
 
-In short words, phase two is building a proof of work and causality based, asynchronous distributed system with modular, versioned, extensible components standing in place of a transaction execution engine.
+In short words, phase two is building a proof of work and causality based, weakly asynchronous distributed system with modular, versioned, extensible components standing in place of a transaction execution engine.
+
+(Synchrony is required for issuance control of tokens only, not for transactions, thus 'weakly asynchronous')
 
 - switch to edwards curves for all security-related hash functions
 - change from elliptic curve to Schnorr signatures
