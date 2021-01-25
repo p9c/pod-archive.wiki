@@ -18,6 +18,8 @@ In short words, phase two is building a proof of work and causality based, weakl
 
 In addition we will be seeking to collaborate with projects building open source, security audited hardware, detached signers, offline mesh network systems that can maintain transaction throughput in areas with temporary outages of service, with integrating into current exchange systems from ATMs to exchanges, and ultimately negotiating contracts with gaming and online application developers to integrate this system into at least part of theirs.
 
+Further regarding the mesh - without access to a current chain, the nodes can revert to a system of vouchers where users use their network identity to change ownership, and the mesh opportunistically updates the state of these tokens as nodes connect, which should work for the most part as a system of electronic local peer to peer cash in extended periods of loss of outside connection (becoming increasingly rare, but not impossible). Meanwhile, the mesh can still transport non-chain information, such as streaming media, instant messages, social posts, and the like, given that there is nodes in the mesh running the service. When connection returns the archive can be uploaded.
+
 Also note, that 'compute' as I use it here just means 'work' and by work everything from checking a transaction builds on a valid previous transaction, to serving up a virtual reality collaborative environment, to using the network to obfuscate the path of traffic for large scale adversaries, to storing files to relaying streaming video and propagating it to unlimited scale.
 
 - switch to edwards curves for all security-related hash functions
