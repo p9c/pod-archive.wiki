@@ -1,6 +1,6 @@
 # Welcome to ParallelCoin Wiki
 
-## About the Plan 9 Crypto Hard Fork
+## Phase One of Plan 9 (Plan 9 from Crypto Space Hard Fork)
 
 - long division based proof of work
 - shorter block times - 68 seconds
@@ -8,7 +8,7 @@
 - multicast based mining control system for mining farms
 - cross platform GUI wallet with access to all necessary features
 
-## Phase Two of Plan 9
+## Phase Two of Plan 9 (You will be assimilated)
 
 - switch to edwards curves for all security-related hash functions
 - change from elliptic curve to Schnorr signatures
