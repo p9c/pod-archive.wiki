@@ -2,6 +2,8 @@
 
 ## Phase One of Plan 9 (Plan 9 from Crypto Space Hard Fork)
 
+Phase one is both the debut of the developers and administrators working on the project, their current career thesis, and aiming to render the ParallelCoin blockchain up to date as a simple payment network with limited currency issuance, and improving security against malicious miners and promoting maximal wide distribution of the tokens to improve the 'currency area' driving adoption.
+
 - long division based proof of work (CPUs have the fastest dividers)
 - shorter block times - 68 seconds (to improve distribution with big miner userbase)
 - 9 different, prime based parallel block schedules with proportional rewards (to reduce timing attack surface)
