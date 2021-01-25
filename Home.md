@@ -1,0 +1,27 @@
+# Welcome to ParallelCoin Wiki
+
+## About the Plan 9 Crypto Hard Fork
+
+- long division based proof of work
+- shorter block times - 68 seconds
+- 9 different, prime based parallel block schedules with proportional rewards
+- multicast based mining control system for mining farms
+- cross platform GUI wallet with access to all necessary features
+
+## Phase Two of Plan 9
+
+- switch to edwards curves for all security-related hash functions
+- change from elliptic curve to Schnorr signatures
+- eliminate the transaction processing scripting engine and replace it with a versioned API format that moves execution to optional part of node function
+- separate signature checking from state playback so fast nodes can specialise in the execution, while others merely certify blocks
+- mining no longer regulates the production of blocks, only the issuance of tokens. Instead of only the fungible base DUO token, there is tokens that grant limited time (number of blocks, as in from the issuance control) right to sign in various capacities for various things. Mainly immediate finalising of transactions and of blocks. Blocks are produced by nodes that have valid block production tokens, transactions and blocks are done by those who hold transaction and block tokens.
+- instead of a compiler and virtual machine to run complex transaction types, these are modules that run as independent executables (easy to contain also therefore) that a node will automatically download, compile and deploy if the user sets the node to do this and has provided the node the signing key behind the token granting this permission.
+- by eliminating stake as a regulator of behaviour, instead we replace it with an identity. Before you can mine or validate or compute, you have to register an identity. This identity is required when operating the functions the token enables. The identity has a record of bad behaviour reports, and both reported identities and identities that are reporting nodes to be faulty when other nodes majority disagree is a bad behaviour, and with each block a small amount is added to the score, and each bad behaviour causes a loss of days worth of additional score, and because it's all recorded, a node that is falsely giving bad behaviour reports on other nodes, their reports turn around and apply to them (yay hammurabi). 
+
+  In this way the field of validators is open, but will form marketplaces on-chain surrounding the mineable tokens, as some users may specialise in mining these tokens, or DUO, or validating, or computing. Computing is another thing. For each type of transaction API, eg validating is just one, but each other type of compute, tied to the message types involved (transactions). Nodes will have configuration to set a price to pay for the type of transactions they run compute for, as well as the possibility of buying them to trade, either between tokens or for DUO currency. In this way also the system will cope better with changing ratios of compute and validation, and total magnitude of the number of network participants.
+- the new system will be 100% Go, and 100% based on source code only, only the initial spore installer is in binary form and rebuilds itself to run.
+- the spore shell system underpins the mechanism for arbitrarily upgradeable transaction processing (which scripting is one solution for), and ideally eventually one of the modules in the system will be creating a namespace and hosting all the modules and weighting their priority of storage by their demand.
+- the spore shell, the new 'wallet', which basically runs apps that do things on the network, eventually grows into a complete runtime and app delivery platform, and then also, its own development environment platform, and, well, the sky is the limit but the idea is to replace all centralised systems with entirely decentralised, open systems, from court archives and estates to proof of ownership of property tied to cryptographically secured micro markings and other machine readable proofs, to interest bearing deposits, to exchanges, to marketplaces.
+- this is not a 'panacaea' system but rather an attempt to build a distributed system framework that eliminates the need for anyone to roll anything again when it's already been done and polished. What *we* as Plan 9 Crypto will build on it, will be things that are essential to things for us, so we make the nice fast chain, the framework, we build a few of our own things like chat, social networks, etc, but the overall goal is we are building the technology that everyone will inevitably adopt:
+
+# YOU WILL BE ASSIMILATED
