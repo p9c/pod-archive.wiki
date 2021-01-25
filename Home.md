@@ -4,9 +4,9 @@
 
 - long division based proof of work (CPUs have the fastest dividers)
 - shorter block times - 68 seconds (to improve distribution with big miner userbase)
-- 9 different, prime based parallel block schedules with proportional rewards
-- multicast based mining control system for mining farms
-- cross platform GUI wallet with access to all necessary features
+- 9 different, prime based parallel block schedules with proportional rewards (to reduce timing attack surface)
+- multicast based mining control system for mining farms (preshared keys just like wifi)
+- cross platform GUI wallet with access to all necessary features (windows, mac, linux, bsd at first, then android and iOS)
 
 ## Phase Two of Plan 9 (You will be assimilated)
 
