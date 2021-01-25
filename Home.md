@@ -10,6 +10,8 @@
 
 ## Phase Two of Plan 9 (You will be assimilated)
 
+In short words, phase two is building a proof of work and causality based, weakly synchronous distributed system with modular, versioned, extensible components standing in place of a transaction execution engine.
+
 - switch to edwards curves for all security-related hash functions
 - change from elliptic curve to Schnorr signatures
 - eliminate the transaction processing scripting engine and replace it with a versioned API format that moves execution to optional part of node function
