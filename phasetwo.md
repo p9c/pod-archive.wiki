@@ -10,9 +10,13 @@ When the protocol takes heed of timestamps issued by participants in the network
 
 For this reason, to varying degrees it is agreed by DS theorists that asynchronous protocols that depend on causality are superior to ones that depend on clocks.
 
-The Spore Protocol opens a way to a functioning protocol that has need of time to regulate some of its activities
+The Spore Protocol opens a way to a functioning protocol that has need of time to regulate some of its activities, by using gossip message propagation to declare subjective acceptance of a time window for a given time-controlled event.
 
-Instead of directly using values that cannot possibly be consensus, timing of these time related events is regulated by a 2/3 majority who finalise what time it is and the network responds accordingly. 
+Instead of directly using values that cannot possibly be consensus, timing of these time related events is regulated by a 2/3 majority who finalise what time it is and the network responds accordingly, and that this state is constantly communicated between nodes. 
+
+The protocol will also thereby give a means to help nodes become synchronised by adding a non-consensus protocol to synchronise towards the median of network participants dynamically.
+
+#### But the important thing is that timestamps mean nothing, only ongoing active chatter proving liveness.
 
 Nodes call who is next to run and start calling the next once their subjective window shows it is time. None of this requires timestamps, but a consensus shared timetable, which will be somewhere between 1.5 and 3 seconds, based on the maximal average latency under average conditions.
 
