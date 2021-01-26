@@ -14,7 +14,7 @@ Proof of Stake has a serious weakness to do with an effect of its patterns of di
 
 Thus, to resolve this, we make a protocol that maintains ephemeral consensus about the state of progress, of which node is up to be the leader in a given task, and create secondary consensus zones as spore APIs can be (will usually be) protocols themselves, with consensus structured to suit the task.
 
-## Core Features
+## The 9 Pillars of Plan 9 Phase Two Protocol
 
 1. Versioned API replaces an execution engine and execution is divided from validation so that nodes can specialise with their required capabilities (latency, storage, connection speed, network locality) to implement other APIs.
 
