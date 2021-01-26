@@ -40,9 +40,15 @@ Thus, to resolve this, we make a protocol that uses Proof of Work to time-rate-c
     
     3. grant the right to vote on accepting new protocols into the chain
 
+    These tokens will be tradeable and a transaction type will exist that records their exchange rates, as well as offer transactions that initiate and set the maker/taker sides of the deal.
+
 4. The core of the system is a kind of source-code based distributed software repository shell environment. Every individual module of the system is implemented in a standalone executable with bindings to a series of logistical coordination libraries, and is distributed and deployed on the network via syncing, compiling and executing the module. Each module exports an API via bindings that app developers use to interact with each app.
 
-5. New APIs added to the network can include their own data storage strategy, and blockchain as such with its immutablity and being append-only does not suit data with a short window of user value. In other words, a wrapper could easily be made that talks Spore on one side and on the other, is, for example, the Bitcoin blockchain. The use of bitcoin can then be transparently mediated and becomes an oracle for the users of the Plan 9 Spore network. The data stored on the ParallelCoin Spore asynchronous blockchain would then be new block hashes, and due to being immutable, the state changes from chain reorgs due to forks overtaking the previously main chain would be recorded here also, which would be useful for auditing their network. All that is required is to glue the protocol's API to the Spore API and the two networks effectively become one, from the Spore network's perspective.
+5. New APIs added to the network can include their own data storage strategy, and blockchain as such with its immutablity and being append-only does not suit data with a short window of user value. In other words, a wrapper could easily be made that talks Spore on one side and on the other, is, for example, the Bitcoin blockchain. 
+
+    The use of bitcoin can then be transparently mediated and becomes an oracle for the users of the Plan 9 Spore network. The data stored on the ParallelCoin Spore asynchronous blockchain would then be new block hashes, and due to being immutable, the state changes from chain reorgs due to forks overtaking the previously main chain would be recorded here also, which would be useful for auditing their network. 
+
+    All that is required is to glue the protocol's API to the Spore API and the two networks effectively become one, from the Spore network's perspective.
 
 6. Time is a necessary tool in the coordination of a distributed system, but it cannot be relied upon as it is subjective and thus prone to breaking the consensus. As such, instead of requiring timestamps, two process are indirectly regulated by subjective time combined with a limited, small quorum:
 
