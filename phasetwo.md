@@ -4,7 +4,9 @@
 
 ## Rationale
 
-Centralisation is the hidden gremlin hidden behind the concept of Weak Synchrony in Distributed Systems Theory. When the protocol takes heed of timestamps issued by participants in the network, which implicitly cannot be the subjectively, more so the greater the latency between most distant nodes, the clock becomes a primary attack surface to disrupt the function of the network.
+Centralisation is the hidden gremlin hidden behind the concept of Weak Synchrony in Distributed Systems Theory. 
+
+When the protocol takes heed of timestamps issued by participants in the network, which implicitly are subjective, the time becomes an attack vector.
 
 For this reason, to varying degrees it is agreed by DS theorists that asynchronous protocols that depend on causality are superior to ones that depend on clocks.
 
