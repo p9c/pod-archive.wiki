@@ -1,6 +1,6 @@
 # The Spore Protocol
 
-###### Phase Two
+###### Plan 9 from Crypto Space: Phase Two
 
 ## Rationale
 
