@@ -1,5 +1,7 @@
 # The Spore Protocol
 
+###### Phase Two
+
 ## Rationale
 
 Centralisation is the hidden gremlin hidden behind the concept of Weak Synchrony in Distributed Systems Theory. When the protocol takes heed of timestamps issued by participants in the network, which implicitly cannot be the subjectively, more so the greater the latency between most distant nodes, the clock becomes a primary attack surface to disrupt the function of the network.
