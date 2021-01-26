@@ -1,0 +1,36 @@
+# The Spore Protocol
+
+## Rationale
+
+Centralisation is the hidden gremlin hidden behind the concept of Weak Synchrony in Distributed Systems Theory. When the protocol takes heed of timestamps issued by participants in the network, which implicitly cannot be the subjectively, more so the greater the latency between most distant nodes, the clock becomes a primary attack surface to disrupt the function of the network.
+
+For this reason, to varying degrees it is agreed by DS theorists that asynchronous protocols that depend on causality are superior to ones that depend on clocks.
+
+The Spore Protocol opens a way to a functioning protocol that has need of time to regulate some of its activities, and instead of directly using values that cannot possibly be consensus, timing of these time related events is regulated by a 2/3 majority who finalise what time it is and the network responds accordingly. Nodes call who is next to run and start calling the next once their subjective window shows it is time. None of this requires timestamps, but a consensus shared timetable, which will be somewhere between 1.5 and 3 seconds, based on the maximal average latency under average conditions.
+
+In a pure open distributed system, some parts of the system have to be near zero cost of entry. This is both a means to acquiring users and strengthening security, as well as bringing value into the network to back its tokens up and maintain the essential economic incentive structure that favours virtuous and humble players, and thus opposing mischief of all kinds.
+
+Proof of Stake has a serious weakness to do with an effect of its patterns of distribution that excessively favours early adopters to the expense of growth, and the protocols often don't scale well past a hundred nodes.
+
+Thus, to resolve this, we make a protocol that maintains ephemeral consensus about the state of progress, of which node is up to be the leader in a given task, and create secondary consensus zones as spore APIs can be (will usually be) protocols themselves, with consensus structured to suit the task.
+
+## Core Features
+
+1. Versioned API replaces an execution engine and execution is divided from validation so that nodes can specialise with their required capabilities (latency, storage, connection speed, network locality) to implement other APIs.
+
+2. The central chain only stores its primary fungible tokens and checkpoint type information for the other APIs that are added to the network, which each use storage access strategies that fit their use case.
+
+3. Miners dig not only the core network token (DUO) but tokens that grant a number of uses for a given service in the network. There is also tokens that:
+  1. grant the right to finalise transactions
+  2. grant the right to publish blocks
+  3. grant the right to vote on accepting new protocols into the chain
+
+4. The core of the system is a kind of source-code based distributed software repository shell environment. Every individual module of the system is implemented in a standalone executable with bindings to a series of logistical coordination libraries, and is distributed and deployed on the network via syncing, compiling and executing the module. Each module exports an API via bindings that app developers use to interact with each app.
+
+5. New APIs added to the network can include their own data storage strategy, and blockchain as such with its immutablity and being append-only does not suit data with a short window of user value. In other words, a wrapper could easily be made that talks Spore on one side and on the other, is, for example, the Bitcoin blockchain. The use of bitcoin can then be transparently mediated and becomes an oracle for the users of the Plan 9 Spore network. The data stored on the ParallelCoin Spore asynchronous blockchain would then be new block hashes, and due to being immutable, the state changes from chain reorgs due to forks overtaking the previously main chain would be recorded here also, which would be useful for auditing their network. All that is required is to glue the protocol's API to the Spore API and the two networks effectively become one, from the Spore network's perspective.
+
+6. Time is a necessary tool in the coordination of a distributed system, but it cannot be relied upon as it is subjective and thus prone to breaking the consensus. As such, instead of requiring timestamps, two process are indirectly regulated by subjective time combined with a limited, small quorum:
+
+  1. Issuance of new blocks - to implement this, nodes that are participating in block production all send out beacons to call the creation of the next block as defined by the random number generator combined with the current set of active validation tokens and a declaration of intent message that says a given token has an active node available. When a node's clock says it's time for the next in line, it starts making the new declaration/calling. The node must get its new block to the majority of its peers before the deadline. Thus, the clock matters, but we make a fuzzy edge on it that relegates the time to a subjective, network-created consensus, smooth instead of discrete. 
+
+  2. Issuance of tokens - The base currency unit, DUO, by a subjective time quorum computes a difficulty adjustment, the precision is 1 second so the network favours a cluster of nodes that can make the message dialogs that are required. The new tokens would be issued at a fixed amount, with a steadily increasing duration between them to enforce an exponential decay, flat issuance rate over time. The exact second they should appear is consensus, and when nodes are within 500ms of each other they will all agree on the difficulty target for the next block. By this, simply widening the variance threshold, the claims of time as used in most distributed protocols are not even made, simply the network finds its agreement as it is synchronised to be able to do. If it is sufficiently synchronised then the value that forms this majority in the quorum becomes the next target, and it goes in the current block. So this is an active, gossip based consensus about time, and should work given the right time limits combined with the latency properties of the network.
