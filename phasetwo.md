@@ -34,7 +34,7 @@ Thus, to resolve this, we make a protocol that uses Proof of Work to time-rate-c
 
 3. Miners dig not only the core network token (DUO) but tokens that grant a number of uses for a given service in the network. There is also tokens that:
     
-    1. grant the right to finalise transactions
+    1. grant the right to execute transactions
     
     2. grant the right to publish blocks
     
@@ -43,6 +43,8 @@ Thus, to resolve this, we make a protocol that uses Proof of Work to time-rate-c
         These tokens will be tradeable and a transaction type will exist that records their exchange rates, as well as offer transactions that initiate and set the maker/taker sides of the deal.
         
         The order of block production is fixed through the consensus of active and intending validators, combined with a hash function to select the participants, and is not predictable as it depends on which nodes are recently intending to produce, but is predictable in as far as that set remains unchanged for a series of blocks while the pool remains static.
+
+        Executing transactions can be considered to be the identical concept as finalising as used in Tendermint and Polkadot protocols, and cognate to the Flow concept of execution. The transactions are published first, thus committing them, but the execution comes later and ends up as a transaction in the block that follows its consensus discovery process's completion.
 
 4. The core of the system is a kind of source-code based distributed software repository shell environment. Every individual module of the system is implemented in a standalone executable with bindings to a series of logistical coordination libraries, and is distributed and deployed on the network via syncing, compiling and executing the module. Each module exports an API via bindings that app developers use to interact with each app.
 
