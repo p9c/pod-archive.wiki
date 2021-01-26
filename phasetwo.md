@@ -40,7 +40,9 @@ Thus, to resolve this, we make a protocol that uses Proof of Work to time-rate-c
     
     3. grant the right to vote on accepting new protocols into the chain
 
-    These tokens will be tradeable and a transaction type will exist that records their exchange rates, as well as offer transactions that initiate and set the maker/taker sides of the deal.
+        These tokens will be tradeable and a transaction type will exist that records their exchange rates, as well as offer transactions that initiate and set the maker/taker sides of the deal.
+        
+        The order of block production is fixed through the consensus of active and intending validators, combined with a hash function to select the participants, and is not predictable as it depends on which nodes are recently intending to produce, but is predictable in as far as that set remains unchanged for a series of blocks while the pool remains static.
 
 4. The core of the system is a kind of source-code based distributed software repository shell environment. Every individual module of the system is implemented in a standalone executable with bindings to a series of logistical coordination libraries, and is distributed and deployed on the network via syncing, compiling and executing the module. Each module exports an API via bindings that app developers use to interact with each app.
 
