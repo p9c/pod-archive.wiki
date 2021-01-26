@@ -12,6 +12,8 @@ Phase one is both the debut of the developers and administrators working on the 
 
 ## Phase Two of Plan 9 (You will be assimilated)
 
+### Formal Specification
+
 In short words, phase two is building a proof of work and causality based, weakly asynchronous distributed system with modular, versioned, extensible components standing in place of a transaction execution engine.
 
 (Synchrony is required for issuance control of tokens only, not for transactions)
