@@ -10,7 +10,7 @@ The fungi in particular further to their use of spores and amazing genders also 
 
 It is this latter analogy that the name refers to most of all - treating other systems as first class citizens of this system, recognising that an API starts from a query and response message type.
 
-## Rationale
+## [Rationale](rationale)
 
 Centralisation is the hidden gremlin hidden behind the concept of Weak Synchrony in Distributed Systems Theory. 
 
@@ -34,7 +34,7 @@ Proof of Stake has a serious weakness to do with an effect of its patterns of di
 
 Thus, to resolve this, we make a protocol that uses Proof of Work to time-rate-control the issuance of tokens for spending and tokens granting the right to operate validator nodes on given protocol APIs. 
 
-## The 9 Pillars of Plan 9 Phase Two Protocol
+## [The 9 Pillars of Plan 9 Phase Two Protocol](ninepillars)
 
 1. Versioned API replaces an execution engine and execution is divided from validation so that nodes can specialise with their required capabilities (latency, storage, connection speed, network locality) to implement other APIs.
 
