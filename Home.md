@@ -18,4 +18,5 @@ In this phase we completely rewrite the protocol using all of the best available
 
 ### [Formal Specification](phasetwo)
 
-### [spore](https://github.com/p9c/spore) is the beginnings of the new system
+You can find the beginnings of the implementation here: [https://github.com/p9c/spore](https://github.com/p9c/spore) 
+
