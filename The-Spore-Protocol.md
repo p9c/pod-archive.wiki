@@ -16,4 +16,4 @@ Spores are microscopic and function as kernels for smaller, quite different orga
 
 ## [Rationale](rationale)
 
-## [The 9 Pillars of The Spore Protocol](The-9-Pillars-of-The-Spore-Protocol)
+## [The Ontology of Spore](Ontology)
