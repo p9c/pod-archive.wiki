@@ -1,4 +1,6 @@
 
+###### TODO: making an ontology graph of the entities composing Spore
+
 The architecture of Spore consists of 9 elements:
 
 - API
