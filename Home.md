@@ -4,7 +4,7 @@
 
 The original version of the Parallelcoin client and wallet lives inside [pod](https://github.com/p9c/pod) here: [https://github.com/p9c/pod/tree/master/legacy](https://github.com/p9c/pod/tree/master/legacy).
 
-This project was immediately abandoned by its original creator shortly after release in early 2014. In June, 2015, users on the Bitcointalk forum, specifically initiated by [@marcetin](https://bitcointalk.org/index.php?action=profile;u=89796) who is also here on github: [https://github.com/marcetin/](https://github.com/marcetin/).
+This project was immediately abandoned by its original creator shortly after release in early 2014. In June, 2015, users on the Bitcointalk forum, specifically initiated by [@marcetin](https://bitcointalk.org/index.php?action=profile;u=89796) who is also here on github: [https://github.com/marcetin/](https://github.com/marcetin/), started planning an upgrade for the chain.
 
 Some time later, in mid 2018, after searching for developers to update the network, they found [Loki](https://github.com/l0k18) to build an upgrade to the network. As at writing, now 2 1/2 years later, the release is almost ready. Bear in mind that Loki had not built any large application before and was quite new at programming in Go when he started, and there has been big funding problems and quite some part of that 2 1/2 years Loki was unable to work at all due to this and problems with immigration. 
 
