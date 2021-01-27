@@ -4,6 +4,14 @@
 
 The original version of the Parallelcoin client and wallet lives inside [pod](https://github.com/p9c/pod) here: [https://github.com/p9c/pod/tree/master/legacy](https://github.com/p9c/pod/tree/master/legacy).
 
+This project was immediately abandoned by its original creator shortly after release in early 2014. In June, 2015, users on the Bitcointalk forum, specifically initiated by [@marcetin](https://bitcointalk.org/index.php?action=profile;u=89796) who is also here on github: [https://github.com/marcetin/](https://github.com/marcetin/).
+
+Some time later, in mid 2018, after searching for developers to update the network, they found [Loki](https://github.com/l0k18) to build an upgrade to the network. As at writing, now 2 1/2 years later, the release is almost ready.
+
+The original version has a serious bug with its difficulty adjustment that makes it unable to adjust to large changes in hash power, and over time this has led to a steady lengthening of the block time, as at 2019 it was already around 12 minutes.
+
+So, the Plan 9 Hard fork was begun:
+
 ## Phase One of Plan 9 (Plan 9 from Crypto Space Hard Fork)
 
 Phase one is both the debut of the developers and administrators working on the project, their current career thesis, and aiming to render the ParallelCoin blockchain up to date as a simple payment network with limited currency issuance, and improving security against malicious miners and promoting maximal wide distribution of the tokens to improve the 'currency area' driving adoption.
