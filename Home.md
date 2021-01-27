@@ -1,5 +1,9 @@
 # Welcome to ParallelCoin Wiki
 
+## Legacy
+
+The original version of the Parallelcoin client and wallet lives inside [pod](https://github.com/p9c/pod) here: [https://github.com/p9c/pod/tree/master/legacy](https://github.com/p9c/pod/tree/master/legacy).
+
 ## Phase One of Plan 9 (Plan 9 from Crypto Space Hard Fork)
 
 Phase one is both the debut of the developers and administrators working on the project, their current career thesis, and aiming to render the ParallelCoin blockchain up to date as a simple payment network with limited currency issuance, and improving security against malicious miners and promoting maximal wide distribution of the tokens to improve the 'currency area' driving adoption.
