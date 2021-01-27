@@ -16,7 +16,7 @@ Phase one is about taking the *token* from Parallelcoin network, upgrading its p
 
 In this phase we completely rewrite the protocol using all of the best available knowledge to create the first fully asynchronous blockchain system that is built to be extended and can integrate and encompass every other platform into its base should the users want the integration. This allows instant cross-chain atomic swaps from the ground up, and introduces the idea of a universal blockchain framework that forms a protocol for integrating other protocols. Hence the reference to the Borg.
 
-### [Formal Specification](phasetwo)
+For more details about Spore, see the [Formal Specification](phasetwo). 
 
 You can find the beginnings of the implementation here: [https://github.com/p9c/spore](https://github.com/p9c/spore) 
 
