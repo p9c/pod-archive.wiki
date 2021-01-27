@@ -1,4 +1,15 @@
 
+The architecture of Spore consists of 9 elements:
+
+- API
+- Chain
+- Mining
+- Code
+- Clocks
+- Embedding
+- Mesh
+- Projector
+
 1. Versioned API replaces an execution engine and execution is divided from validation so that nodes can specialise with their required capabilities (latency, storage, connection speed, network locality) to implement other APIs.
 
 2. The central chain only stores its primary fungible tokens and checkpoint type information for the other APIs that are added to the network, which each use storage access strategies that fit their use case.
