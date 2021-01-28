@@ -32,7 +32,7 @@ In this phase we completely rewrite the protocol using all of the best available
 
 For more details about Spore, see the [The Spore Protocol](The-Spore-Protocol). 
 
-[![]https://github.com/p9c/pod/blob/master/docs/ontology.svg)](https://raw.githubusercontent.com/p9c/pod/master/docs/ontology.svg)
+[![](https://github.com/p9c/pod/blob/master/docs/ontology.svg)](https://raw.githubusercontent.com/p9c/pod/master/docs/ontology.svg)
 
 You can find the beginnings of the implementation here: [https://github.com/p9c/spore](https://github.com/p9c/spore) 
 
