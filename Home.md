@@ -32,5 +32,7 @@ In this phase we completely rewrite the protocol using all of the best available
 
 For more details about Spore, see the [The Spore Protocol](The-Spore-Protocol). 
 
+![Spore Protocol Ontology Diagram](https://github.com/p9c/pod/blob/master/docs/ontology.svg)
+
 You can find the beginnings of the implementation here: [https://github.com/p9c/spore](https://github.com/p9c/spore) 
 
