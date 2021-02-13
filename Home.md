@@ -6,9 +6,7 @@ The original version of the Parallelcoin client and wallet lives inside [pod](ht
 
 This project was immediately abandoned by its original creator shortly after release in early 2014. In June, 2015, users on the Bitcointalk forum, specifically initiated by [@marcetin](https://bitcointalk.org/index.php?action=profile;u=89796) who is also here on github: [https://github.com/marcetin/](https://github.com/marcetin/), started planning an upgrade for the chain.
 
-Some time later, in mid 2018, after searching for developers to update the network, they found [Loki](https://github.com/l0k18) to build an upgrade to the network. As at writing, now 2 1/2 years later, the release is almost ready. Bear in mind that Loki had not built any large application before and was quite new at programming in Go when he started, and there has been big funding problems and quite some part of that 2 1/2 years Loki was unable to work at all due to this and problems with immigration. 
-
-Note that until there is funding Loki has moved to part time working on this project, though he means to finish it as soon as possible, and thus all this work to promote and provide information to investors about what is being done and what is planned. It is likely that if all the expenditure was counted, so far the project has directly consumed about EUR20k, which is of course peanuts for a big software project.
+Some time later, in mid 2018, after searching for developers to update the network, they found [Loki](https://github.com/l0k18) to build an upgrade to the network. 
 
 The original version has a serious bug with its difficulty adjustment that makes it unable to adjust to large changes in hash power, and over time this has led to a steady lengthening of the block time, as at 2019 it was already around 12 minutes.
 
