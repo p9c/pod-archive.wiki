@@ -1,5 +1,9 @@
 # Welcome to ParallelCoin Wiki
 
+## Specifications
+
+[ParallelCoin Network Specifications](ParallelCoin-Specifications)
+
 ## Legacy
 
 The original version of the Parallelcoin client and wallet lives inside [pod](https://github.com/p9c/pod) here: [https://github.com/p9c/pod/tree/master/legacy](https://github.com/p9c/pod/tree/master/legacy).
